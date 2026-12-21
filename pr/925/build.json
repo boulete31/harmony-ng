@@ -1,0 +1,11 @@
+{
+  "channel": "pr:925",
+  "kind": "pr",
+  "pr": 925,
+  "branch": null,
+  "sha": "ba179a19b3212bd25447fcc6fc04d5c318b0117c",
+  "run": 42,
+  "built_at": "2026-12-21T12:21:45Z",
+  "version": "4.0.1.42",
+  "platform": "v4-time64"
+}

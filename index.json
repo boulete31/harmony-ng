@@ -1,0 +1,32 @@
+{
+  "builds": [
+    {
+      "kind": "nightly",
+      "channel": "nightly",
+      "pr": null,
+      "branch": null,
+      "folder": "nightly",
+      "title": "main",
+      "version": "4.0.1.41",
+      "sha": "d37d6c3164df5b5bea9e470d38b34c525d49ba28",
+      "run": 41,
+      "built_at": "2026-12-21T09:31:29Z",
+      "platform": "v4-time64",
+      "size": 8659490
+    },
+    {
+      "kind": "pr",
+      "channel": "pr:925",
+      "pr": 925,
+      "branch": null,
+      "folder": "pr/925",
+      "title": "feat(bluetooth): forward a BLE keyboard to the active Harmony device",
+      "version": "4.0.1.42",
+      "sha": "ba179a19b3212bd25447fcc6fc04d5c318b0117c",
+      "run": 42,
+      "built_at": "2026-12-21T12:21:45Z",
+      "platform": "v4-time64",
+      "size": 8659765
+    }
+  ]
+}
